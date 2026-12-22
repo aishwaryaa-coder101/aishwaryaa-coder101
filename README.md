@@ -10,7 +10,7 @@
   <img src="https://www.gitskins.com/api/section/metro-about?username=aishwaryaa-coder101&mode=dark&v=2026-11-11" width="100%" alt="About Aishwaryaa Premsudha: Girls Who Code Student, GSSOC Contributor" />
 </picture>
 
-<a href="https://github.com/aishwaryaa-coder101/study_chatbot"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=aishwaryaa-coder101&i=0&r=study_chatbot&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=aishwaryaa-coder101&i=0&r=study_chatbot&mode=dark&v=2026-11-11" width="49%" alt="study_chatbot: " /></picture></a>
+<a href="https://github.com/aishwaryaa-coder101/study_chatbot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-card?username=aishwaryaa-coder101&i=0&r=study_chatbot&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=aishwaryaa-coder101&i=0&r=study_chatbot&mode=dark&v=2026-11-11" width="49%" alt="study_chatbot: " /></picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-stack?username=aishwaryaa-coder101&mode=light&v=2026-11-11" />
