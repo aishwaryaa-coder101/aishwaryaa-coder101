@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-map?username=aishwaryaa-coder101&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=aishwaryaa-coder101&mode=light&v=2026-11-11" width="100%" alt="Aishwaryaa Premsudha's repositories as a metro map, one line per language" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/metro-map?username=aishwaryaa-coder101&mode=dark&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=aishwaryaa-coder101&mode=dark&v=2026-11-11" width="100%" alt="Aishwaryaa Premsudha's repositories as a metro map, one line per language" />
 </picture>
 
 <sub>Every line is a language I write; every stop is one of my projects.</sub>
